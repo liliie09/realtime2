@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>LeafCheck - Deteksi penyakit daun jambu air</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="{{ url_for('static', filename='img/favicon.ico') }}" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="{{ url_for('static', filename='lib/animate/animate.min.css') }}" rel="stylesheet">
+    <link href="{{ url_for('static', filename='lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="top-bar row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start">
+                <small><i class="fa fa-map-marker-alt me-2"></i>Aceh, Indonesia</small>
+                <small class="ms-4"><i class="fa fa-envelope me-2"></i>nurulsafina35@gmail.com</small>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-light py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+                <a href="{{ url_for('index') }}" class="navbar-brand ms-4 ms-lg-0">
+                <h1 class="fw-bold text-primary m-0">Leaf<span class="text-secondary">Che</span>ck</h1>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto p-4 p-lg-0">
+                    <a href="{{ url_for('index') }}" class="nav-item nav-link active">Home</a>
+                    <a href="{{ url_for('about') }}" class="nav-item nav-link active">Info Disease</a>
+                    <a href="{{ url_for('contact') }}" class="nav-item nav-link active">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+<br><br>
+
+    <!-- Feature Start -->
+    <div class="container-fluid bg-light bg-icon py-6">
+        <div class="container">
+            <div class="section-header text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <h1 class="display-5 mb-4">Jenis Penyakit Dan Pencegahannya</h1>
+                <p>Berikut adalah beberapa jenis penyakit yang sering menyerang daun jambu air. Untuk mengetahui penjelasan lebih 
+                    lanjut tentang cara pencegahannya, klik Read More</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid w-100" src="{{ url_for('static', filename='img/antraknosa.jpeg') }}" alt="">
+                        <h4 class="mb-3">Antraknosa</h4>
+                        <p class="mb-4">Penyakit antraknosa pada daun jambu air adalah suatu penyakit yang disebabkan oleh cendawan Gloeosporium sp. dan 
+                            ditandai oleh bercak coklat kehitaman pada daun. Penyakit ini dapat mengakibatkan buah busuk, daun berlubang, dan defoliasi yang parah
+                             jika tidak ditangani dengan baikTanaman yang terinfeksi menunjukkan gejala bercak-bercak yang meluas dan akhirnya menyebabkan jaringan daun mengering serta rontok</p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('detail_antraknosa') }}" >Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4" src="{{ url_for('static', filename='img/berlubang (17).jpg') }}" alt="">
+                        <h4 class="mb-3">Berlubang</h4>
+                        <p class="mb-4">Penyakit daun berlubang pada jambu air umumnya disebabkan oleh infeksi jamur seperti Cercospora dan Phyllosticta, 
+                            bakteri Xanthomonas campestris, atau serangan hama seperti ulat pengunyah daun. Gejalanya meliputi 
+                            munculnya bercak coklat atau hitam yang kemudian mengering dan membentuk lubang, atau lubang dengan tepi tidak rata akibat gigitan hama.</p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('detail_berlubang') }}" >Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4" src="{{ url_for('static', filename='img/embunjelaga.jpg') }}" alt="">
+                        <h4 class="mb-3">Embun Jelaga</h4>
+                        <p class="mb-4">Penyakit embun jelaga pada daun jambu air adalah infeksi yang disebabkan oleh jamur saprofitik seperti Capnodium sp. Jamur ini 
+                            membentuk lapisan hitam seperti jelaga pada permukaan daun, menghalangi fotosintesis dan mengurangi kesehatan tanaman secara keseluruhan. Meskipun embun jelaga sendiri tidak merusak jaringan tanaman, 
+                            lapisan hitamnya dapat menghambat proses fotosintesis, mengurangi pertumbuhan, dan kualitas buah. .</p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('detail_embun') }}" >Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4" src="{{ url_for('static', filename='img/gall2.jpg') }}" alt="">
+                        <h4 class="mb-3">Gall</h4>
+                        <p class="mb-4">Gall pada daun jambu air adalah pembengkakan atau pertumbuhan abnormal yang disebabkan oleh serangan hama seperti tungau, kutu, 
+                            atau infeksi patogen seperti bakteri dan jamur. Gall biasanya muncul sebagai benjolan atau jaringan yang membesar di permukaan daun, batang,
+                             atau cabang, dan dapat mengganggu pertumbuhan normal tanaman serta mengurangi 
+                            kemampuan fotosintesis. Penyakit ini dapat menyebabkan daun menguning, layu, atau bahkan rontok jika infeksi atau serangan hama cukup parah. </p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('detail_gall') }}" >Read More</a>
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                         <img class="img-fluid mb-4" src="{{ url_for('static', filename='img/layu.jpg') }}" alt="">
+                        <h4 class="mb-3">Layu Fusarium</h4>
+                        <p class="mb-4">Penyakit layu Fusarium pada daun jambu air disebabkan oleh jamur Fusarium oxysporum, yang menyerang sistem vaskular tanaman, 
+                            menghambat aliran air dan nutrisi. Gejalanya meliputi daun yang menguning, layu, dan akhirnya rontok, dimulai dari daun tua dan menyebar ke 
+                            daun muda. Batang yang terinfeksi mungkin 
+                            menunjukkan perubahan warna coklat kemerahan di bagian pembuluhnya. Penyakit ini dapat menyebabkan kematian tanaman jika tidak ditangani. </p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('detail_layu') }}" >Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4" src="{{ url_for('static', filename='img/mosaicvirus (3).jpg') }}" alt="">
+                        <h4 class="mb-3">Mosaic Virus</h4>
+                        <p class="mb-4">Mosaic virus yang menyebabkan daun menggulung pada jambu air adalah infeksi virus yang mengakibatkan gejala daun menggulung, serta 
+                            munculnya pola bercak atau garis kuning dan hijau muda yang tidak beraturan, menyerupai mosaik. Daun yang 
+                            terinfeksi seringkali menjadi kerdil, keriting, dan bertekstur kasar, yang menghambat fotosintesis dan pertumbuhan tanaman secara keseluruhan.
+                            Virus ini biasanya disebarkan oleh serangga vektor seperti kutu daun atau melalui alat-alat pertanian yang terkontaminasi.</p>
+                        <a class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill" href="{{ url_for('mosaic') }}" >Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Feature End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h1 class="fw-bold text-primary mb-4">Leaf<span class="text-secondary">Che</span>ck</h1>
+                    <p> </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Address</h4>
+                    <p><i class="fa fa-map-marker-alt me-3"></i>Aceh Indonesia</p>
+                    <p><i class="fa fa-envelope me-3"></i>nurulsafina35@gmail.com</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Quick Links</h4>
+                    <a href="{{ url_for('index') }}" class="btn btn-link">Home</a>
+                    <a href="{{ url_for('about') }}" class="btn btn-link">Info Disease</a>
+                    <a href="{{ url_for('contact') }}" class="btn btn-link">Contact</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Newsletter</h4>
+                    <p> </p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                        <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+                        <br>Distributed By: <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="static/lib/wow/wow.min.js"></script>
+    <script src="static/lib/easing/easing.min.js"></script>
+    <script src="static/lib/waypoints/waypoints.min.js"></script>
+    <script src="static/lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="static/js/main.js"></script>
+</body>
+
+</html>
